@@ -56,7 +56,7 @@ src/Approval.js    Duyệt trực tiếp, hủy duyệt khi thay đổi, lệnh 
 src/Publisher.js   Meta publisher, journal trước gửi, receipt và đối soát
 src/Scheduler.js   Bộ điều phối từng bước, backoff và email
 tests/            Kiểm thử offline bằng Node.js
-docs/             Kiến trúc, triển khai, kiểm thử và vận hành
+docs/             Kiến trúc, triển khai, portal, kiểm thử và vận hành
 ```
 
 ## Phát triển và GitHub
@@ -82,7 +82,7 @@ git push -u origin main
 
 Git sẽ yêu cầu đăng nhập qua cơ chế của máy bạn; không đưa token vào URL. Các Script Properties không nằm trong Git. Xem thêm [kiến trúc và giới hạn](docs/ARCHITECTURE.md) trước khi vận hành dài hạn.
 
-## Tài liệu chính thức
+## Portal Trạm MKT\n\nA web operations portal is available in the draft PR. It reuses the existing Marketing Dashboard spreadsheet for CRM and revenue, reads content from the CMS, and uses a dedicated Trạm Google Calendar. Configure sign-in and access following [docs/PORTAL_SETUP.md](docs/PORTAL_SETUP.md). Do not share the backing spreadsheet with staff.\n\n## Tài liệu chính thức
 
 Tích hợp OpenAI dựa trên [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) và [Image generation](https://developers.openai.com/api/docs/guides/image-generation). Scheduler cần tuân thủ [quota Apps Script](https://developers.google.com/apps-script/guides/services/quotas); trigger không đảm bảo chạy chính xác từng giây. Các model cấu hình là mặc định có thể thay đổi theo quyền tài khoản, không phải tuyên bố model mới nhất.
 
